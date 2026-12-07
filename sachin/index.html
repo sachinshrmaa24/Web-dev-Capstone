@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crestline Estates — Residential &amp; Commercial Listings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="Crestline Estates Home">
+        <svg class="brand-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+        </svg>
+        <span>Crestline Estates</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#agents">Agents</a></li>
+          <li><a href="#inquiry">Inquiry</a></li>
+        </ul>
+      </nav>
+
+      <a href="#inquiry" class="btn btn-primary btn-sm">Schedule Tour</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-overlay"></div>
+      <img
+        src="images/hero-estate.png"
+        alt="Modern residential home with warm exterior lighting and landscaped yard"
+        class="hero-bg"
+      />
+      <div class="container hero-content">
+        <span class="eyebrow">Curated Property Portfolio</span>
+        <h1 id="hero-heading">Find a Home Built for Everyday Living</h1>
+        <p class="hero-lead">
+          Explore verified homes, sunlit city apartments, and family townhouses with transparent pricing and local guidance.
+        </p>
+        <div class="hero-actions">
+          <a href="#listings" class="btn btn-primary">Browse Properties</a>
+          <a href="#agents" class="btn btn-light">Meet Agents</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="listings" class="section" aria-labelledby="listings-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="listings-heading">Featured Properties</h2>
+          <p>Filter visually by property type, budget range, or bedroom count.</p>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="filter-sidebar" aria-label="Property Filters">
+            <h3>Filter Listings</h3>
+
+            <div class="filter-group">
+              <p class="filter-title">Property Type</p>
+              <label class="check-item"><input type="checkbox" checked /> Independent Villa</label>
+              <label class="check-item"><input type="checkbox" checked /> City Apartment</label>
+              <label class="check-item"><input type="checkbox" /> Townhouse</label>
+            </div>
+
+            <div class="filter-group">
+              <label for="budget-range">Max Budget</label>
+              <select id="budget-range">
+                <option value="all">Any Price</option>
+                <option value="300k">Up to $300,000</option>
+                <option value="600k">Up to $600,000</option>
+                <option value="1m">$600,000+</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <p class="filter-title">Bedrooms</p>
+              <label class="check-item"><input type="radio" name="beds" checked /> Any</label>
+              <label class="check-item"><input type="radio" name="beds" /> 2+ Bedrooms</label>
+              <label class="check-item"><input type="radio" name="beds" /> 3+ Bedrooms</label>
+            </div>
+          </aside>
+
+          <div class="grid-3 property-grid">
+            <article class="property-card">
+              <img src="images/prop-villa.png" alt="Two-story detached house with wide patio and garden" />
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="price">$685,000</span>
+                  <span class="badge">For Sale</span>
+                </div>
+                <h3>Oakridge Courtyard Villa</h3>
+                <p class="location">Oakridge District · 4 Beds · 3 Baths · 2,650 sq ft</p>
+                <p class="desc">Private courtyard, open dining area, shaded patio, and two-car garage.</p>
+              </div>
+            </article>
+
+            <article class="property-card">
+              <img src="images/prop-apartment.png" alt="Bright modern living room in an urban apartment with floor-to-ceiling windows" />
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="price">$340,000</span>
+                  <span class="badge">Ready to Move</span>
+                </div>
+                <h3>Harborview Corner Loft</h3>
+                <p class="location">Midtown Commons · 2 Beds · 2 Baths · 1,280 sq ft</p>
+                <p class="desc">Corner natural light, oak flooring, dedicated work nook, and elevator access.</p>
+              </div>
+            </article>
+
+            <article class="property-card">
+              <img src="images/prop-townhouse.png" alt="Row of contemporary townhouses along a quiet tree-lined street" />
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="price">$475,000</span>
+                  <span class="badge">New Listing</span>
+                </div>
+                <h3>Cedar Row Townhome</h3>
+                <p class="location">Cedar Grove · 3 Beds · 2.5 Baths · 1,890 sq ft</p>
+                <p class="desc">Walkable neighborhood near parks and schools with rooftop terrace space.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="section section-tinted" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="highlights-heading">Market Snapshot</h2>
+          <p>Key figures across active neighborhoods.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="metric-card">
+            <strong>140+</strong>
+            <span>Active Verified Homes</span>
+          </article>
+          <article class="metric-card">
+            <strong>18 Days</strong>
+            <span>Average Time to Close</span>
+          </article>
+          <article class="metric-card">
+            <strong>12</strong>
+            <span>Neighborhoods Covered</span>
+          </article>
+          <article class="metric-card">
+            <strong>98%</strong>
+            <span>Client Satisfaction</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section" aria-labelledby="agents-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="agents-heading">Featured Advisor</h2>
+          <p>Direct support from neighborhood valuation to final walkthroughs.</p>
+        </div>
+
+        <div class="agent-grid">
+          <article class="agent-card">
+            <img src="images/agent-profile.png" alt="Portrait of real estate advisor Hannah Patel in a bright office" />
+            <div class="agent-info">
+              <span class="role">Senior Residential Advisor</span>
+              <h3>Hannah Patel</h3>
+              <p>9 years guiding first-time buyers and families through residential purchases, inspections, and closing negotiations.</p>
+              <ul class="agent-tags">
+                <li>Family Homes</li>
+                <li>Price Valuation</li>
+                <li>Virtual Tours</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inquiry" class="section section-tinted" aria-labelledby="inquiry-heading">
+      <div class="container form-container">
+        <div class="section-header">
+          <h2 id="inquiry-heading">Property Inquiry &amp; Viewing</h2>
+          <p>Share your preferred property and timing to arrange a visit.</p>
+        </div>
+
+        <form class="inquiry-form" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="buyer-name">Full Name</label>
+              <input id="buyer-name" name="buyer-name" type="text" placeholder="Your full name" required />
+            </div>
+
+            <div class="field">
+              <label for="buyer-email">Email Address</label>
+              <input id="buyer-email" name="buyer-email" type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="property-select">Property of Interest</label>
+              <select id="property-select" name="property-select">
+                <option value="villa">Oakridge Courtyard Villa ($685,000)</option>
+                <option value="loft">Harborview Corner Loft ($340,000)</option>
+                <option value="townhome">Cedar Row Townhome ($475,000)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="visit-date">Preferred Visit Date</label>
+              <input id="visit-date" name="visit-date" type="date" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Questions or Requirements</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Ask about parking, HOA dues, or open-house hours..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="brand-logo footer-logo">Crestline Estates</a>
+        <p class="footer-copy">Residential listings, neighborhood insights, and viewing support.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#listings">Listings</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#agents">Agents</a>
+        <a href="#inquiry">Inquiry</a>
+      </div>
+
+      <div class="footer-social" aria-label="Social Media Links">
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" />
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Crestline Estates. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
